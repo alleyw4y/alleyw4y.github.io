@@ -254,6 +254,11 @@ a.underline:focus-visible::after {
 	color: #f9dbbd;
 }
 
+.buttonStyle:active {
+	box-shadow: none;
+	transform: translateY(2px);
+}
+
 .buttonsContainer {
 	display: flex;
 	justify-content: center;
